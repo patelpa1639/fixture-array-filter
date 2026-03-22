@@ -4,7 +4,7 @@
  * @returns {Array<{name: string, active: boolean}>}
  */
 function getActiveUsers(users) {
-  return users.filter(user => user.active);
+  return users.filter(user => !user.active);
 }
 
 module.exports = { getActiveUsers };
